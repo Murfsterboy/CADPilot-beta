@@ -1,0 +1,1 @@
+Clipper library by Angus Johnson (http://www.angusj.com), JavaScript port by Timo. Distributed under the Boost Software License 1.0.
