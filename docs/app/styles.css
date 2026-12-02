@@ -528,3 +528,4 @@ table.bom .txt { padding: 6px 8px; font-size: 13px; }
 .tut-read-bar { height: 3px; border-radius: 2px; background: var(--line); overflow: hidden; }
 .tut-read-bar span { display: block; height: 100%; width: 100%; background: var(--accent); transform-origin: left; animation: tutread linear forwards; }
 @keyframes tutread { from { transform: scaleX(1); } to { transform: scaleX(0); } }
+.row.tut-glow { border-radius: 8px; }
