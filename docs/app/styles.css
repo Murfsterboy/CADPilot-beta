@@ -492,3 +492,27 @@ table.bom .txt { padding: 6px 8px; font-size: 13px; }
 .install-hint .ub-txt { flex: 1; min-width: 0; display: flex; flex-direction: column; line-height: 1.25; }
 .install-hint .ub-txt small { color: var(--muted, #6b7785); }
 .muted { color: var(--muted, #6b7785); }
+
+/* guided tutorials (Learn) */
+.tut-card { position: fixed; z-index: 1000; left: 8px; right: 8px; }
+.tut-block { position: fixed; inset: 0; z-index: 990; background: transparent; }
+.tut-finger { position: fixed; left: 0; top: 0; z-index: 1001; display: none; pointer-events: none; margin: -2px 0 0 -11px; filter: drop-shadow(0 3px 6px rgba(0, 0, 0, .35)); will-change: transform; }
+.tut-finger svg { display: block; transform-origin: 11px 2px; }
+.tut-finger.press svg { animation: tutpress .3s ease; }
+@keyframes tutpress { 50% { transform: scale(.86); } }
+.tut-ripple { position: fixed; z-index: 1000; width: 46px; height: 46px; margin: -23px 0 0 -23px; border-radius: 50%; border: 3px solid var(--accent); pointer-events: none; animation: tutripple .6s ease-out forwards; }
+@keyframes tutripple { from { transform: scale(.3); opacity: 1; } to { transform: scale(1.3); opacity: 0; } }
+.tut-glow { box-shadow: 0 0 0 3px var(--accent), 0 0 18px var(--accent) !important; }
+.tut-tick { position: fixed; left: 50%; top: 45%; z-index: 1002; width: 96px; height: 96px; margin: -48px 0 0 -48px; border-radius: 50%; background: var(--ok, #2e9d5b); color: #fff; display: flex; align-items: center; justify-content: center; pointer-events: none; animation: tuttick 1.6s ease forwards; }
+.tut-tick .ic { width: 56px; height: 56px; }
+@keyframes tuttick { 0% { transform: scale(.2); opacity: 0; } 20% { transform: scale(1.1); opacity: 1; } 30% { transform: scale(1); } 80% { opacity: 1; } 100% { opacity: 0; } }
+.demo-progress { display: flex; gap: 4px; }
+.demo-progress span { flex: 1; height: 4px; border-radius: 2px; background: var(--line); }
+.demo-progress span.on { background: var(--accent); }
+.demo-progress span.cur { background: var(--accent); opacity: .5; }
+.learn-item .learn-tick { width: 30px; height: 30px; flex: none; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; background: var(--line); }
+.learn-item .learn-tick .ic { width: 16px; height: 16px; }
+.learn-item.done .learn-tick { background: var(--ok, #2e9d5b); color: #fff; }
+.tut-card .demo-btns { flex-wrap: nowrap; }
+.tut-card .demo-btns .btn { flex: 0 1 auto; white-space: nowrap; padding: 6px 9px; }
+@media (max-width: 440px) { .tut-card .demo-btns .btn .ic { display: none; } .tut-card .demo-btns { gap: 5px; } }
