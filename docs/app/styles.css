@@ -516,3 +516,15 @@ table.bom .txt { padding: 6px 8px; font-size: 13px; }
 .tut-card .demo-btns { flex-wrap: nowrap; }
 .tut-card .demo-btns .btn { flex: 0 1 auto; white-space: nowrap; padding: 6px 9px; }
 @media (max-width: 440px) { .tut-card .demo-btns .btn .ic { display: none; } .tut-card .demo-btns { gap: 5px; } }
+/* tutorial card: one line while the finger works, a reading bar before that */
+.tut-card { transition: opacity .25s ease; }
+.tut-card.tut-mini { left: 50%; right: auto; transform: translateX(-50%); max-width: calc(100vw - 16px); padding: 4px 6px 4px 12px; gap: 0; opacity: .94; border-radius: 999px; animation: tutmini .3s ease; }
+.tut-card.tut-mini .demo-head { font-size: 13px; white-space: nowrap; }
+.tut-card.tut-mini .demo-head b { overflow: hidden; text-overflow: ellipsis; }
+.tut-card.tut-mini .demo-head .ib { width: 26px; height: 26px; }
+.tut-card.tut-mini .demo-progress, .tut-card.tut-mini .demo-text, .tut-card.tut-mini .demo-btns { display: none; }
+@keyframes tutmini { from { opacity: 0; transform: translateX(-50%) scale(.9); } to { opacity: .94; transform: translateX(-50%) scale(1); } }
+.tut-card.tut-reading { cursor: pointer; }
+.tut-read-bar { height: 3px; border-radius: 2px; background: var(--line); overflow: hidden; }
+.tut-read-bar span { display: block; height: 100%; width: 100%; background: var(--accent); transform-origin: left; animation: tutread linear forwards; }
+@keyframes tutread { from { transform: scaleX(1); } to { transform: scaleX(0); } }
