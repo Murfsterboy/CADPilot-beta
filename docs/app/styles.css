@@ -219,6 +219,41 @@ button.pick-row { background: none; color: inherit; text-align: left; font: inhe
 .folder-thumb > span .ic { width: 52px; height: 52px; color: var(--accent); opacity: .8; }
 .folder-thumb.mosaic { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 2px; }
 .folder-thumb.mosaic img { width: 100%; height: 100%; object-fit: cover; min-height: 0; }
+/* folder mosaic: 1 picture fills the box, 2 sit side by side, 3 = one big + two small */
+.folder-thumb.mosaic.n1 { grid-template-columns: 1fr; grid-template-rows: 1fr; }
+.folder-thumb.mosaic.n2 { grid-template-rows: 1fr; }
+.folder-thumb.mosaic.n3 img:first-child { grid-row: span 2; }
+.folder-thumb.mosaic { overflow: hidden; }
+/* Settings → Card size (Large is the original look) */
+.proj-grid.size-medium { grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 8px; }
+.proj-grid.size-medium .proj { border-radius: 12px; }
+.proj-grid.size-medium .meta { padding: 6px 8px; }
+.proj-grid.size-medium .meta b { font-size: 13px; }
+.proj-grid.size-medium .meta small { font-size: 11px; }
+.proj-grid.size-medium .proj .ib { width: 28px; height: 28px; }
+.proj-grid.size-medium .proj .ib .ic { width: 16px; height: 16px; }
+.proj-grid.size-medium .kind-badge { font-size: 10px; padding: 1px 5px 1px 4px; left: 4px; bottom: 4px; }
+.proj-grid.size-medium .folder-thumb > span .ic { width: 36px; height: 36px; }
+.proj-grid.size-small { grid-template-columns: repeat(auto-fill, minmax(76px, 1fr)); gap: 6px; }
+.proj-grid.size-small .proj { border-radius: 10px; }
+.proj-grid.size-small .proj .thumb { aspect-ratio: 1; }
+.proj-grid.size-small .meta { padding: 4px 6px; }
+.proj-grid.size-small .meta b { font-size: 11px; }
+.proj-grid.size-small .meta small { display: none; }
+.proj-grid.size-small .folder-card .meta b .ic { width: 12px; height: 12px; }
+.proj-grid.size-small .proj .ib { width: 24px; height: 24px; right: 1px; top: 1px; }
+.proj-grid.size-small .proj .ib .ic { width: 14px; height: 14px; }
+.proj-grid.size-small .kind-badge { font-size: 0; gap: 0; padding: 2px; left: 3px; bottom: 3px; }
+.proj-grid.size-small .kind-badge .ic { width: 11px; height: 11px; }
+.proj-grid.size-small .folder-thumb > span .ic { width: 28px; height: 28px; }
+.proj-grid.size-list { grid-template-columns: 1fr; gap: 6px; }
+.proj-grid.size-list .proj { display: flex; align-items: center; border-radius: 10px; min-height: 56px; }
+.proj-grid.size-list .proj .thumb { width: 72px; flex: none; aspect-ratio: 4/3; }
+.proj-grid.size-list .meta { flex: 1; min-width: 0; padding: 6px 44px 6px 10px; }
+.proj-grid.size-list .kind-badge { font-size: 0; gap: 0; padding: 2px; left: 3px; bottom: 3px; }
+.proj-grid.size-list .kind-badge .ic { width: 11px; height: 11px; }
+.proj-grid.size-list .proj .ib { top: 50%; transform: translateY(-50%); right: 6px; background: none; color: var(--muted); }
+.proj-grid.size-list .folder-thumb > span .ic { width: 28px; height: 28px; }
 .pick-list { display: flex; flex-direction: column; gap: 6px; max-height: 55vh; overflow-y: auto; }
 .pick-row { display: flex; align-items: center; gap: 10px; padding: 6px 8px; border: 1px solid var(--line); border-radius: 10px; cursor: pointer; }
 .pick-row input { width: 22px; height: 22px; flex: none; accent-color: var(--accent); }
