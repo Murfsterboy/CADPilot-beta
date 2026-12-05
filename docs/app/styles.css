@@ -667,3 +667,16 @@ table.bom .txt { padding: 6px 8px; font-size: 13px; }
 .wn-ic svg { width: 22px; height: 22px; color: var(--teal, #1a9c8c); }
 .wn .linkbtn { background: none; border: 0; padding: 4px 0 0; color: var(--accent, #e8611f); font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; }
 .wn-earlier .wn-rel { opacity: .92; }
+
+/* Simulate: what do you want to check?, shake and buckle results */
+.fea-studies { display: grid; gap: 10px; }
+.fea-study { display: grid; grid-template-columns: 42px 1fr; gap: 12px; align-items: center; text-align: left; padding: 12px; border: 1.5px solid var(--line); border-radius: 14px; background: var(--panel); color: var(--text); font: inherit; cursor: pointer; }
+.fea-study.on { border-color: var(--accent); background: var(--accentSoft); }
+.fea-study .ic svg { width: 30px; height: 30px; color: #178a7c; }
+.fea-study b { display: block; font-size: 16px; }
+.fea-study small { display: block; color: var(--muted); font-size: 13px; line-height: 1.35; margin-top: 2px; }
+.fea-verdict.info { background: rgba(47, 111, 222, .1); color: var(--accent2); }
+.fea-modes { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 6px; }
+.fea-mode { display: flex; flex-direction: column; align-items: flex-start; gap: 1px; padding: 8px 10px; border: 1.5px solid var(--line); border-radius: 10px; background: var(--panel); color: var(--text); font: inherit; cursor: pointer; }
+.fea-mode.on { border-color: var(--accent); background: var(--accentSoft); }
+.fea-mode span { font-size: 13px; color: var(--muted); }
