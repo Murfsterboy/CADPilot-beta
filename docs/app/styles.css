@@ -629,7 +629,7 @@ table.bom .txt { padding: 6px 8px; font-size: 13px; }
 
 /* ---------- Simulate (FEA) ---------- */
 .fea-legend { position: absolute; left: 10px; top: 60px; z-index: 5; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 8px 10px; display: grid; grid-template-columns: 14px auto; grid-template-rows: auto 1fr; gap: 4px 8px; font-size: 12px; box-shadow: var(--shadow); height: 190px; }
-.fea-probe { position: absolute; left: 10px; right: 10px; top: 10px; z-index: 6; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 6px 36px 6px 12px; display: flex; flex-wrap: wrap; gap: 2px 12px; align-items: center; font-size: 12.5px; box-shadow: var(--shadow); min-height: 40px; box-sizing: border-box; }
+.fea-probe { position: absolute; left: 10px; right: 10px; bottom: calc(var(--sheet-b, 0px) + 10px); z-index: 6; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 6px 36px 6px 12px; display: flex; flex-wrap: wrap; gap: 2px 12px; align-items: center; font-size: 12.5px; box-shadow: var(--shadow); min-height: 40px; box-sizing: border-box; }
 .fea-probe .icon-btn { position: absolute; top: 50%; right: 4px; transform: translateY(-50%); width: 28px; height: 28px; }
 .fea-legend b { grid-column: 1 / 3; font-size: 12px; }
 .fea-bar { width: 14px; border-radius: 4px; background: linear-gradient(to bottom, #db2626, #fad126, #26b873, #2e5cd9); }
