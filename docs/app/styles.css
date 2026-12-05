@@ -638,4 +638,5 @@ table.bom .txt { padding: 6px 8px; font-size: 13px; }
 .fea-verdict { border-radius: 10px; padding: 9px 12px; font-weight: 600; margin-bottom: 8px; font-size: 14px; }
 .fea-verdict.ok { background: rgba(38, 184, 115, .15); color: var(--ok); }
 .fea-verdict.warn { background: rgba(250, 180, 30, .18); color: var(--warn); }
+.fea-disclaimer { margin: 10px 0 4px; padding: 9px 12px; border: 1.5px solid var(--err); border-radius: 10px; background: rgba(212, 59, 59, .08); font-size: 12.5px; line-height: 1.4; }
 .fea-verdict.bad { background: rgba(212, 59, 59, .15); color: var(--err); }
