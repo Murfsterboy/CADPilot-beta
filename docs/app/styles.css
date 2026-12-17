@@ -823,3 +823,5 @@ table.bom .txt { padding: 6px 8px; font-size: 13px; }
 .badge-medal { width: 110px; height: 110px; border-radius: 50%; margin: 6px auto 10px; background: var(--accent); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 56px; border: 6px solid var(--ok, #2e9b57); }
 .badge-title { font-size: 20px; font-weight: 700; margin-bottom: 2px; }
 .badge .btn { margin-top: 10px; }
+.watch-check { margin-top: 8px; }
+.watch-diag { margin-top: 8px; font-size: 13px; text-align: left; }
