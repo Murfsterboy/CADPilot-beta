@@ -330,12 +330,12 @@ table.bom .txt { padding: 6px 8px; font-size: 13px; }
 .ws-switch .ic { width: 20px; height: 20px; }
 .ws-switch .chev { width: 16px; height: 16px; opacity: .7; }
 .ws-switch.ws-design .ic:first-child { color: #63a8ff; } .ws-switch.ws-assembly .ic:first-child { color: #ff9a52; }
-.ws-switch.ws-drawing .ic:first-child { color: #3fd3cb; } .ws-switch.ws-print .ic:first-child { color: #b592ff; } .ws-switch.ws-cnc .ic:first-child { color: #4fd18b; }
+.ws-switch.ws-drawing .ic:first-child { color: #3fd3cb; } .ws-switch.ws-render .ic:first-child { color: #f3c94e; } .ws-switch.ws-print .ic:first-child { color: #b592ff; } .ws-switch.ws-cnc .ic:first-child { color: #4fd18b; }
 @media (max-width: 380px) { .ws-switch .lbl { display: none; } }
 .menu-item small { display: block; color: var(--muted); font-size: 12px; margin-left: auto; padding-left: 10px; }
 .menu-item.ws-item.on { background: var(--accentSoft); }
 .menu-item.ws-design .ic { color: var(--t-blue); } .menu-item.ws-assembly .ic { color: var(--t-orange); } .menu-item.ws-drawing .ic { color: var(--t-teal); }
-.menu-item.ws-print .ic { color: var(--t-purple); } .menu-item.ws-cnc .ic { color: var(--t-green); }
+.menu-item.ws-render .ic { color: var(--t-yellow); } .menu-item.ws-print .ic { color: var(--t-purple); } .menu-item.ws-cnc .ic { color: var(--t-green); }
 
 /* coloured tool icons, one colour per kind of tool */
 .tool.t-blue .ic { color: var(--t-blue); } .tool.t-orange .ic { color: var(--t-orange); } .tool.t-green .ic { color: var(--t-green); }
