@@ -195,10 +195,11 @@ main .mn-page.hide{display:none}
 }
 .home-links.top { margin: 0 0 10px; }
 /* Start in: one row of six, teal icons without boxes (as in the draft) */
-.ws-tiles { grid-template-columns: repeat(6, 1fr) !important; gap: 2px; }
+.ws-tiles { display: flex !important; flex-wrap: wrap; justify-content: center; gap: 8px 0; } /* seven tiles: four, then three centred */
+.ws-tiles .ws-tile { flex: 0 0 25%; min-width: 0; }
 .ws-tile { border: 0; background: none; min-height: 0; padding: 6px 0; gap: 7px; font-size: 11.5px; font-weight: 700; color: var(--text); }
 .ws-tile .ic { width: 26px; height: 26px; color: var(--t-teal); }
-@media (min-width: 900px) and (orientation: landscape) { .ws-tiles { grid-template-columns: repeat(6, 1fr) !important; } }
+
 
 /* ---- home screen, matched to the draft pictures ---- */
 .home-head.big { padding-bottom: 8px; gap: 10px; }
@@ -262,7 +263,9 @@ main .mn-page.hide{display:none}
   .home-head.big .hh-top > .ib { order: 3; }
   .home-start .home-actions .lbl-s { display: none; }
   .home-start .home-actions .lbl-w { display: inline; }
-  .home-start .ws-tiles { grid-template-columns: repeat(2, 1fr) !important; gap: 8px; }
+  .home-start .ws-tiles { display: grid !important; grid-template-columns: repeat(2, 1fr) !important; gap: 8px; }
+  .home-start .ws-tiles .ws-tile { flex: none; }
+  .home-start .ws-tile:last-child:nth-child(odd) { grid-column: 1 / -1; }
   .home-start .ws-tile { flex-direction: row; justify-content: flex-start; text-align: left; gap: 10px; padding: 8px 10px; border: 1px solid var(--line); background: var(--panel); border-radius: 12px; min-height: 52px; }
   .home-start .ws-tile .ic { width: 34px; height: 34px; padding: 7px; box-sizing: border-box; border-radius: 9px; background: color-mix(in srgb, var(--t-teal) 14%, transparent); flex: none; }
   .home-start .ws-tile .tl { display: flex; flex-direction: column; gap: 1px; font-size: 14px; }
