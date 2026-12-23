@@ -311,6 +311,19 @@ main .mn-page.hide{display:none}
 .ai-input, .ai-panel .txt { font-family: inherit; }
 .ai-input { height: 56px !important; min-height: 56px; padding: 8px 10px; font-size: 14px; }
 .ai-msg code { background: var(--panel); padding: 0 4px; border-radius: 4px; }
+.build-card { border: 1px solid var(--line); border-radius: 12px; padding: 8px 10px; margin: 8px 0; background: var(--panel); }
+.build-buy { background: var(--panel2); border-radius: 10px; padding: 8px 10px; margin: 6px 0 10px; display: flex; flex-direction: column; gap: 3px; font-size: 14px; }
+.build-sheet, .build-bar { margin: 6px 0 12px; }
+.build-card.step-on { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+.step-no { width: 30px; height: 30px; border-radius: 50%; border: 0; background: var(--accent); color: #fff; font-weight: 700; flex: none; }
+.step-bar { position: absolute; top: 64px; left: 50%; transform: translateX(-50%); z-index: 9; display: flex; align-items: center; gap: 4px; background: var(--panel); border-radius: 22px; padding: 4px 6px; box-shadow: var(--shadow); max-width: 92%; }
+.step-bar .fbtn { position: static; flex: none; }
+.step-label { display: flex; flex-direction: column; text-align: center; min-width: 120px; max-width: 46vw; line-height: 1.15; padding: 0 6px; }
+.step-label small { color: var(--muted); font-size: 11px; }
+.step-label b { font-size: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.build-card textarea, .build-card input.txt, .build-steps textarea { font-family: inherit; font-size: 14px; }
+.fix-row { display: grid; grid-template-columns: 1fr 52px 1fr auto; gap: 4px; margin: 3px 0; }
+.fix-row .txt { padding: 6px 8px; font-size: 13px; }
 
 </style></head>
 <body id="top">
